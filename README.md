@@ -1,41 +1,229 @@
-# Doomer-core
+# 🚬 Doomer-core
 
-Doomer-core 1.0.19 for Minecraft Java 26.3
+**Light one up. Watch the world go quiet.**
 
-Install the same JAR on the client and server, with Java 25 and Fabric API for 26.3. Tested with Fabric Loader 0.19.5; Quilt Loader 0.30.2 was last tested with 1.0.2.
+Minecraft Java **26.3** · **Fabric** · Singleplayer and multiplayer
 
-Craft a cigarette from one paper and one tobacco. Hold it in the offhand and flint and steel in the main hand, then press X. Beer is brewed from barley and water bottles without blaze powder; each batch burns one wooden log, wood, plank, stair or slab from the fuel slot. Tobacco grows on farmland from tobacco seeds (grass and chests). Use a green leaf on any wooden fence to hang it underneath; after a few minutes it dries and can be picked. Chests have a 20% chance of dried tobacco with paper. Beer bottles and water bottles stack to 64. Beer extends an active effect by five minutes; another cigarette adds five minutes. Barley seeds grow on farmland like wheat.
+> ⚠️ **Content note:** this mod shows smoking and drinking and has a melancholic, depressive mood. It is a piece of fiction, not advice. Real cigarettes and alcohol harm your health. If the mood hits too close to home, take a break and talk to someone you trust or to a local helpline.
 
-Rebind Light cigarette in Options > Controls > Key Binds > Doomer-core. Mod Menu's configuration button opens the same settings. To renew a burning cigarette, keep it in the offhand, carry another cigarette in the inventory, hold flint and steel and press the assigned key.
+---
 
-Removing the burning cigarette from the offhand or drinking milk immediately returns the player at their current coordinates, puts the cigarette out and clears all remaining effect time. Image and music fade smoothly. Put the cigarette back in the offhand to relight it: the new effect lasts only as long as the unsmoked part. Natural burnout preserves time previously added by beer or another cigarette.
+## 🌫️ Introduction
 
-The reflection is the same world seen differently: reality block for block, frozen over. Snow lies on it, lava is ice, so is water outside the Overworld and still water under the open sky; reality keeps its liquids. Creatures whose head is in water or lava that freezes stay in reality. At any spot only one side runs machines, fluids and growth (the reflection while a smoker is there and nobody is nearby in reality), and everything it does is repeated on the other; what players do is repeated from either side. Snow, and clearing it, stays local. Entities are never copied: creatures, villagers, items, vehicles and decorations near a smoker are moved across with their names, health, trades, homes and leads, stop attacking, and go back when no smoker is near them. Nothing spawns from the frozen biomes. The Ender Dragon and its fight do not cross. Reflection chunks from versions before 1.0.9 are rebuilt from reality when first loaded: creature copies in them are removed, and blocks that exist only there are replaced. In the reflection, snow also lies under tree crowns and is drawn beneath plants, and some flakes fall through the leaves. Transitions preserve the current coordinates, rotation, velocity and inventory. Session time pauses while logged out. The title screen has an independent five minute preview with menu smoke. While it burns, the title reads Doomer Edition, the splashes become red melancholic quotes and twenty rolling doomer panoramas take turns every 30 seconds. Recreate them with ./gradlew -Ppanorama runPanorama, then java tools/PanoramaStyle.java build/panorama/raw src/main/resources <dark-reference.png>.
+You stand in your usual Minecraft world. You light a cigarette. A few seconds later the colors drain away, snow is falling, the water is frozen and a different soundtrack fades in.
 
-Fences, gates, walls, bottom slabs and stairs, paths, bare farmland, composter rims, cacti and plants with a top (flowers, saplings, bushes, mushrooms, sugar cane, bamboo) carry snow caps that a shovel digs into snowballs. Plants, potted plants, fences, walls and gates stand in a snow layer of their own: aim low to dig only the snow, which gives a snowball by hand or with any tool; break what stands in it and the layer stays.
+You have not gone far. You are **in the same place**, only on its other side: your house, your chests, your farm and your named villager are all there. When the cigarette burns out, you come back.
 
-In the reflections, snow blocks, ice, packed ice and blue ice dig out whole by hand or with any tool. Anywhere, blue ice crafts back into 9 packed ice and packed ice into 9 ice. Snow golems follow a player who holds a carrot in either hand, and fight whatever hurts or targets that player. In the reflections snow golems never melt, whatever the biome.
+---
 
-In the reflections, /locate structure, /locate poi and /locate biome (and eyes of ender and treasure maps) find reality's structures, points of interest and biomes, which are at the same coordinates. A biome is found by its usual name or its doomercore:frozen/ name.
+## 🎧 Inspiration
 
-Nether portals, End portals and End gateways connect the three reflections using their normal travel rules. The Nether keeps its 8:1 coordinate scale and ceiling, with permanent underground snowfall, real cavern snow, frozen lava and improved visibility. The End has snow, actual ice patches and its own dragon fight. Whatever was built above the real Nether's build range in the reflection is retained.
+### The mood: Russian doomer music playlists
+The look and feel come from **Russian doomer music playlists on YouTube** and the pictures that go with them: grey winter evenings, quiet streets, a lonely figure with a cigarette, slow and gloomy songs. It is less about horror and more about that heavy, calm, 3 a.m. feeling.
 
-The doomer soundtrack starts fading in only after the reflection has loaded. Portal travel preserves its playback. Expiry first returns the player to the current realm's normal counterpart, then fades the image and soundtrack out over ten seconds after that world has loaded.
+### The idea: the game *Fran Bow*
+The way the two worlds work was inspired by **Fran Bow**, a creepy point-and-click adventure by Killmonday Games. *(Light spoilers for the early game.)*
 
-Build with Java 25: ./gradlew build. Server checks: ./gradlew -Pchecks runServerChecks
+**How it works in Fran Bow:**
+- Fran is a young girl who ends up in Oswald Asylum after a terrible family tragedy.
+- There she gets a medicine called **Duotine**.
+- **Without a pill**, she sees the ordinary-looking version of the place around her.
+- **With a pill**, she sees a second, dark and disturbing version of that **same place**.
+- You need both sides. Items, clues and ways forward that are missing in one can show up in the other.
+- The big question is whether that other side is **a real dimension or only in her head**. The game leaves room for doubt.
 
-The checks are in verification/, the panorama generator in panorama/ and the texture generators in tools/.
+**How that turned into Doomer-core:**
 
-Snow rendering was checked with Iris and Complementary Unbound; other shader packs are untested.
+| Fran Bow | Doomer-core |
+|---|---|
+| A pill opens the other side | A cigarette opens the other side |
+| Without it you see the ordinary side | Without it you are in normal Minecraft |
+| The other side is the same place, changed | The doomer world is your world, frozen over, at the same coordinates |
+| Switching sides helps you solve puzzles | What you do on one side carries over to the other (weather effects like snow stay behind) |
+| Disturbing and horrifying | Cold, quiet and lonely. Mobs leave you alone unless you provoke them |
+| Real or imagined? | You decide |
 
-## Music
+*Doomer-core is a fan-inspired, original mod. It uses no Fran Bow content and is not connected to or endorsed by Killmonday Games. It is not a statement about real medication.*
 
-The soundtrack was generated with Suno AI. Its 70 files are bundled unchanged as streamed Vorbis audio.
+---
 
-## Security
+## ✨ Features
 
-[security/](security/README.md) holds VirusTotal and Microsoft Defender reports for the released 1.0.19 jar, and shows how to rebuild that exact file from this source.
+### 🚬 Smoking and crossing over
+1. Craft a **Cigarette**: 1 Paper + 1 Dried Tobacco.
+2. Put the cigarette in your **offhand**.
+3. Hold **Flint and Steel** in your main hand.
+4. Press **X** (you can change the key).
 
-## License
+- One cigarette lasts **5 minutes**. You see it burn down in your hand and in your inventory.
+- **Want to stay longer?** Light another one from your inventory, or drink a beer: each adds 5 minutes.
+- **Want to go home now?** Take the cigarette out of your offhand or drink milk. You return **right where you are standing**.
+- If you put it out early, you can relight it later. Only the unsmoked part remains.
+- Smoking also makes you get hungry more slowly.
 
-All rights reserved, as declared in fabric.mod.json.
+### ❄️ The doomer world
+- Your world, block for block, under **snow and ice**. Lava is frozen too. In the Overworld, open still water freezes; in the Nether and End, all water does.
+- **The Overworld, Nether and End** each have a doomer side, and portals work between them.
+- Creatures, villagers, pets, vehicles and dropped items near you **come with you**. They are the very same ones, not copies, with their names, health and trades.
+- A zombie horde does not vanish when you cross over. It just **stops attacking**, unless you hit back.
+- No new mobs spawn from the frozen landscape. The Ender Dragon fight does not cross over.
+- Furnaces, farms and other changes stay in sync between the two sides.
+- `/locate` for structures, points of interest and biomes works there, and so do Eyes of Ender and treasure maps.
+
+### ⛏️ Snow and ice you can really use
+- Snow settles on fences, walls, slabs, stairs, paths, farmland, cacti, many plants and more.
+- Plants, fences and gates stand **in** the snow. Aim low to dig **only the snow** and get a snowball, by hand or with any tool. The plant stays.
+- In the doomer world, **Snow Blocks, Ice, Packed Ice and Blue Ice** drop as whole blocks, by hand or with any tool. No Silk Touch needed.
+- Everywhere: **1 Blue Ice → 9 Packed Ice**, and **1 Packed Ice → 9 Ice**.
+
+### ⛄ Snow Golem friends
+- Hold a **carrot** in either hand and Snow Golems will **follow you** and go after whatever attacks or targets you.
+- Their snowballs work like in normal Minecraft: they only damage Blazes, so don't expect a bodyguard that wins fights alone.
+- In the doomer world they **never melt**. Back in a hot biome, normal rules apply.
+
+### 🌾 Farming
+- **Tobacco:** find seeds in grass or chests and plant them on farmland. Hang a **Green Tobacco Leaf** under any wooden fence and wait a few minutes for it to dry.
+- Chests can also contain dried tobacco and paper, and zombies sometimes drop dried tobacco.
+- **Barley:** grows like wheat. **3 Barley = 1 Bread.**
+
+### 🍺 Beer, blackout and hangover
+- Brew it in a **Brewing Stand**: Water Bottles + Barley. Instead of Blaze Powder, the fuel slot takes **wood** (a log, plank, stair, slab and so on).
+- Beer and Water Bottles **stack to 64**. Drinking has its own animation.
+- Drink fast and you go from **Buzzed → Tipsy → Drunk → Wasted → Legless**. Each beer wears off in about 2 minutes.
+- The **10th beer in quick succession** knocks you out. You wake up back in reality with a **hangover** (up to 10 minutes).
+- **Water or milk** helps: four drinks clear a full hangover.
+
+### 🖤 A doomer main menu
+Light a cigarette in the title screen for a 5-minute preview: smoke, music, **"Doomer Edition"**, red melancholic quotes as splash texts and **20 rotating doomer panoramas**.
+
+---
+
+## 📥 Installation
+
+**You need:**
+| What | Version |
+|---|---|
+| Minecraft Java Edition | 26.3 |
+| Java | 25 |
+| Fabric Loader | 0.19.5 or newer |
+| Fabric API | 0.161.0 or newer, for 26.3 |
+| Mod Menu | Optional |
+
+**With the CurseForge app (easy way):**
+1. Create a **Minecraft 26.3** profile with **Fabric**.
+2. Add **Fabric API** and **Doomer-core** to it.
+3. Press **Play**.
+
+**By hand:**
+1. Install Fabric Loader for Minecraft 26.3.
+2. Put the Fabric API and Doomer-core `.jar` files into your `mods` folder.
+3. Start the game with the Fabric profile.
+
+**Playing on a server?** The server **and every player** need the mod.
+
+**Good to know:**
+- The download is large (about **307 MB**) because the music is included. No extra resource pack is needed.
+- The key is under **Options → Controls → Key Binds → Doomer-core**, or in Mod Menu.
+- **Shaders:** the snow was checked with Iris, Sodium and Complementary Unbound. Other shader packs and large modpacks are untested.
+- **Quilt:** last tested with the old version 1.0.2, so treat it as untested now.
+
+---
+
+## 🗑️ Uninstall
+
+> 💾 **Back up your world first.** Removing the mod from an existing world has **not been tested**.
+
+1. Open your world with the mod still installed.
+2. **Return to normal reality** (take the cigarette out of your offhand). On a server, **every player** should do this.
+3. Stay for a moment where you were, so that creatures which crossed over can get back home. If you travelled far inside the doomer world, check that your important pets and villagers are in reality.
+4. Move anything you want to keep from the doomer side back to reality.
+5. Save, quit and **make a backup** of the world folder.
+6. Remove Doomer-core from your `mods` folder or CurseForge profile. Keep Fabric API if other mods need it.
+
+**What to expect:** mod items and blocks (cigarettes, beer, crops, drying tobacco) will disappear, and the doomer dimensions will no longer be reachable. Minecraft may show a warning when loading a world that used to have extra dimensions. If something looks wrong, restore your backup.
+
+---
+
+## 🛡️ Security scans and safety
+
+The scans are for **`DoomerCore_26.3_1.0.19.jar`** (28 November 2026).
+
+**SHA-256:**
+```
+a28d61c4452d2c2e9a3e9b26eaf985c6dc57db4f019b2fecc48f6685ea8bb9ae
+```
+
+| Scanner | Result |
+|---|---|
+| **VirusTotal** | **0 malicious, 0 suspicious.** 63 engines detected nothing, 7 don't support the file type, 1 timed out, 1 failed |
+| **Microsoft Defender** (run by the author) | The report states no threats. It is self-generated and not signed |
+
+- 🔍 [**Check the VirusTotal result yourself**](https://www.virustotal.com/gui/file/a28d61c4452d2c2e9a3e9b26eaf985c6dc57db4f019b2fecc48f6685ea8bb9ae)
+- 📄 [**Full reports and how to verify them**](https://github.com/MephistoPheles666/doomer-core/blob/v1.0.19/security/README.md)
+- 💻 [**Source code**](https://github.com/MephistoPheles666/doomer-core)
+
+**Check your download (Windows PowerShell, run in the download folder):**
+```powershell
+Get-FileHash .\DoomerCore_26.3_1.0.19.jar -Algorithm SHA256
+```
+
+**Don't want to take our word for it?** Building the 1.0.19 source with `./gradlew build` produced a file **identical, byte for byte**, to the scanned one. This was checked on Windows with Oracle JDK 25.0.5; other setups have not been tried.
+
+**Honest fine print:** a clean scan means no known threat was detected. No scan can *prove* that a program is harmless. That is why the source code is public. These results apply only to the file with the hash above.
+
+---
+
+## ⏱️ Time session log
+
+Times are Hungarian local time (CET), 2026.
+
+| Milestone | When |
+|---|---|
+| Earliest file trace: the music | 27 November, 19:51 |
+| Version 1.0.2 source files | 27 November, 22:23 to 28 November, 00:07 |
+| Main AI-assisted session starts | 28 November, 13:09 |
+| Time of the session summary, after the GitHub release | 29 November, 00:32 |
+
+- **Main session:** about **11 hours 25 minutes**
+  - about **6 hours** of AI work (coding, testing, building) over 34 turns, the longest about 71 minutes
+  - about **5.4 hours** in between (trying out versions, reviewing, decisions, breaks)
+- **17 versions** in that session: 1.0.3 to 1.0.19
+- **First file trace to release:** about **28 hours 40 minutes** of calendar time, night included. This is **not** pure working time.
+
+*Figures come from the session log and file dates. The work up to 1.0.2 happened outside the logged session, so its start and duration are unknown. The older file dates are approximate.*
+
+---
+
+## 🎵 Music disclaimer
+
+- The soundtrack has **70 tracks**, **generated with Suno AI** by the mod author on a **Pro plan**.
+- They were **not made from the original Minecraft recordings**. Only the **track names are the same**, because each track takes the place of the one with that name.
+- The files carry the artist tag **Sir Mephisto Pheles**.
+- This is **not** the official Minecraft soundtrack, and the original composers did not make or endorse these tracks.
+- Please **don't extract, re-upload or monetize** the music without the author's permission.
+
+---
+
+## 🤖 AI usage disclaimer
+
+This mod was made **with a lot of help from AI**, and we want to be upfront about it.
+
+- **Code:** in the main session (versions 1.0.3 to 1.0.19), the code, tests, builds and technical documentation were produced by **Claude** (Anthropic's AI, in Claude Code), following the author's ideas and feedback.
+- **Visuals:** several textures, models and the menu panoramas are produced by generator tools in the source code.
+- **Music:** generated with **Suno AI**.
+- **This description:** drafted with AI.
+- **Human part:** the concept, the design decisions, the feedback, the music generation, command line tools, powershell changes, image, video and audio editing, bugfixing, playtesting, virus and malicious code scans and publishing came from the author.
+
+**Testing:** the mod has automated server and game-client tests, but they can't cover everything. Long real life testing, bugfixing and playtesting has taken place by the author, as well as powershell, command line, virus and malicious code scans, video, audio and image edits. Real two-player multiplayer, large modpacks and most shader packs are untested. **Back up your worlds**, and please report bugs on [GitHub](https://github.com/MephistoPheles666/doomer-core/issues).
+
+---
+
+## 📜 License and legal
+
+**All rights reserved.**
+
+**NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.** Not affiliated with or endorsed by Killmonday Games, Suno or Anthropic.
+
+---
+
+*Stay warm out there.* 🌨️
