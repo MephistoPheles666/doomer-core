@@ -1,0 +1,54 @@
+// ./gradlew -Pchecks runServerChecks   (or runClientChecks)
+sourceSets {
+    checks {
+        java.srcDirs = ['verification']
+        resources.srcDirs = ['verification/resources']
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+        runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+    }
+}
+loom {
+    mods {
+        doomercore { sourceSet sourceSets.main }
+        doomerchecks { sourceSet sourceSets.checks }
+    }
+    runs {
+        serverChecks {
+            client()
+            source sourceSets.checks
+            vmArg '-Ddoomer.serverChecks=true'
+            runDir 'build/checks/server'
+        }
+        visualProbe {
+            client()
+            source sourceSets.checks
+            vmArg '-Ddoomer.visualProbe=true'
+            runDir 'build/checks/probe'
+        }
+        clientChecks {
+            client()
+            source sourceSets.checks
+            runDir 'build/checks/client'
+        }
+    }
+}
+
+// Quiet, unattended client settings.
+['server', 'client', 'probe'].each { kind ->
+    def task = tasks.register("prepare${kind.capitalize()}Checks") {
+        def options = file("build/checks/$kind/options.txt")
+        doLast {
+            options.parentFile.mkdirs()
+            options.text = 'guiScale:2\nrenderDistance:3\nsimulationDistance:5\nfullscreen:false\nmaxFps:30\nenableVsync:false\n' +
+                    'onboardAccessibility:false\nshowSubtitles:false\ntutorialStep:none\npauseOnLostFocus:false\nskipMultiplayerWarning:true\n'
+        }
+    }
+    tasks.matching { it.name == (kind == "probe" ? "runVisualProbe" : "run${kind.capitalize()}Checks") }.configureEach {
+        dependsOn task
+        environment 'ALSOFT_DRIVERS', 'null'
+        environment 'SDL_WINDOW_ACTIVATE_WHEN_SHOWN', '0'
+        environment 'SDL_WINDOW_ACTIVATE_WHEN_RAISED', '0'
+    }
+}
+
+dependencies { checksRuntimeOnly 'com.terraformersmc:modmenu:21.0.1' }

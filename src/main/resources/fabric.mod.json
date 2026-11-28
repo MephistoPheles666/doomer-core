@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "doomercore",
+  "version": "1.0.19",
+  "name": "Doomer-core",
+  "description": "A cigarette, a winter reflection, and a different soundtrack.",
+  "authors": [
+    "Samuel"
+  ],
+  "environment": "*",
+  "license": "All-Rights-Reserved",
+  "icon": "assets/doomercore/icon.png",
+  "entrypoints": {
+    "main": [
+      "hu.samuel.doomercore.DoomerCore"
+    ],
+    "client": [
+      "hu.samuel.doomercore.client.DoomerClient"
+    ],
+    "modmenu": [
+      "hu.samuel.doomercore.client.ModMenuEntry"
+    ]
+  },
+  "mixins": [
+    "doomercore.mixins.json",
+    {
+      "config": "doomercore.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.161.0"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": []
+    }
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

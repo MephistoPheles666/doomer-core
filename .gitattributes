@@ -1,0 +1,5 @@
+# No line ending conversion: a clone must build the released jar byte for byte.
+* -text
+*.png binary
+*.ogg binary
+*.jar binary

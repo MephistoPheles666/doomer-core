@@ -1,0 +1,422 @@
+[
+  {
+    "title": "A Familiar Room",
+    "event": "track.afamiliarroom",
+    "original": "minecraft:music/game/a_familiar_room",
+    "menu": false
+  },
+  {
+    "title": "aerie",
+    "event": "track.aerie",
+    "original": "minecraft:music/game/swamp/aerie",
+    "menu": false
+  },
+  {
+    "title": "Alpha",
+    "event": "track.alpha",
+    "original": "minecraft:music/game/end/alpha",
+    "menu": false
+  },
+  {
+    "title": "An Ordinary Day",
+    "event": "track.anordinaryday",
+    "original": "minecraft:music/game/an_ordinary_day",
+    "menu": false
+  },
+  {
+    "title": "ancestry",
+    "event": "track.ancestry",
+    "original": "minecraft:music/game/ancestry",
+    "menu": false
+  },
+  {
+    "title": "aria_math",
+    "event": "track.ariamath",
+    "original": "minecraft:music/game/creative/aria_math",
+    "menu": false
+  },
+  {
+    "title": "Axolotl",
+    "event": "track.axolotl",
+    "original": "minecraft:music/game/water/axolotl",
+    "menu": false
+  },
+  {
+    "title": "Ballad of the Cats",
+    "event": "track.balladofthecats",
+    "original": "minecraft:music/game/nether/ballad_of_the_cats",
+    "menu": false
+  },
+  {
+    "title": "Beginning 2",
+    "event": "track.beginning2",
+    "original": "minecraft:music/menu/beginning_2",
+    "menu": true
+  },
+  {
+    "title": "Below and Above",
+    "event": "track.belowandabove",
+    "original": "minecraft:music/game/below_and_above",
+    "menu": false
+  },
+  {
+    "title": "Biome Fest",
+    "event": "track.biomefest",
+    "original": "minecraft:music/game/creative/biome_fest",
+    "menu": false
+  },
+  {
+    "title": "Blind Spots",
+    "event": "track.blindspots",
+    "original": "minecraft:music/game/creative/blind_spots",
+    "menu": false
+  },
+  {
+    "title": "Boss",
+    "event": "track.boss",
+    "original": "minecraft:music/game/end/boss",
+    "menu": false
+  },
+  {
+    "title": "Broken Clocks",
+    "event": "track.brokenclocks",
+    "original": "minecraft:music/game/broken_clocks",
+    "menu": false
+  },
+  {
+    "title": "Bromeliad",
+    "event": "track.bromeliad",
+    "original": "minecraft:music/game/bromeliad",
+    "menu": false
+  },
+  {
+    "title": "Chrysopoeia",
+    "event": "track.chrysopoeia",
+    "original": "minecraft:music/game/nether/crimson_forest/chrysopoeia",
+    "menu": false
+  },
+  {
+    "title": "Clark",
+    "event": "track.clark",
+    "original": "minecraft:music/game/clark",
+    "menu": false
+  },
+  {
+    "title": "Comforting Memories",
+    "event": "track.comfortingmemories",
+    "original": "minecraft:music/game/comforting_memories",
+    "menu": false
+  },
+  {
+    "title": "Concrete Halls",
+    "event": "track.concretehalls",
+    "original": "minecraft:music/game/nether/concrete_halls",
+    "menu": false
+  },
+  {
+    "title": "Crescent Dunes",
+    "event": "track.crescentdunes",
+    "original": "minecraft:music/game/crescent_dunes",
+    "menu": false
+  },
+  {
+    "title": "Danny",
+    "event": "track.danny",
+    "original": "minecraft:music/game/danny",
+    "menu": false
+  },
+  {
+    "title": "Dead Voxel",
+    "event": "track.deadvoxel",
+    "original": "minecraft:music/game/nether/dead_voxel",
+    "menu": false
+  },
+  {
+    "title": "Deeper",
+    "event": "track.deeper",
+    "original": "minecraft:music/game/deeper",
+    "menu": false
+  },
+  {
+    "title": "Dragon Fish",
+    "event": "track.dragonfish",
+    "original": "minecraft:music/game/water/dragon_fish",
+    "menu": false
+  },
+  {
+    "title": "Dreiton",
+    "event": "track.dreiton",
+    "original": "minecraft:music/game/creative/dreiton",
+    "menu": false
+  },
+  {
+    "title": "Dry hands",
+    "event": "track.dryhands",
+    "original": "minecraft:music/game/dry_hands",
+    "menu": false
+  },
+  {
+    "title": "Ebb",
+    "event": "track.ebb",
+    "original": "minecraft:music/game/ebb",
+    "menu": false
+  },
+  {
+    "title": "Echo in the Wind",
+    "event": "track.echointhewind",
+    "original": "minecraft:music/game/echo_in_the_wind",
+    "menu": false
+  },
+  {
+    "title": "Eld Unknown",
+    "event": "track.eldunknown",
+    "original": "minecraft:music/game/eld_unknown",
+    "menu": false
+  },
+  {
+    "title": "Endless",
+    "event": "track.endless",
+    "original": "minecraft:music/game/endless",
+    "menu": false
+  },
+  {
+    "title": "Featherfall",
+    "event": "track.featherfall",
+    "original": "minecraft:music/game/featherfall",
+    "menu": false
+  },
+  {
+    "title": "Firebugs",
+    "event": "track.firebugs",
+    "original": "minecraft:music/game/swamp/firebugs",
+    "menu": false
+  },
+  {
+    "title": "Fireflies",
+    "event": "track.fireflies",
+    "original": "minecraft:music/game/fireflies",
+    "menu": false
+  },
+  {
+    "title": "Floating Dream",
+    "event": "track.floatingdream",
+    "original": "minecraft:music/game/floating_dream",
+    "menu": false
+  },
+  {
+    "title": "Floating Trees",
+    "event": "track.floatingtrees",
+    "original": "minecraft:music/menu/floating_trees",
+    "menu": true
+  },
+  {
+    "title": "Haggstrom",
+    "event": "track.haggstrom",
+    "original": "minecraft:music/game/haggstrom",
+    "menu": false
+  },
+  {
+    "title": "Haunt Muskie",
+    "event": "track.hauntmuskie",
+    "original": "minecraft:music/game/creative/haunt_muskie",
+    "menu": false
+  },
+  {
+    "title": "Home",
+    "event": "track.home",
+    "original": "minecraft:music/game/home",
+    "menu": false
+  },
+  {
+    "title": "Infinite Amethyst",
+    "event": "track.infiniteamethyst",
+    "original": "minecraft:music/game/infinite_amethyst",
+    "menu": false
+  },
+  {
+    "title": "Key",
+    "event": "track.key",
+    "original": "minecraft:music/game/key",
+    "menu": false
+  },
+  {
+    "title": "komorebi",
+    "event": "track.komorebi",
+    "original": "minecraft:music/game/komorebi",
+    "menu": false
+  },
+  {
+    "title": "Labyrinthine",
+    "event": "track.labyrinthine",
+    "original": "minecraft:music/game/swamp/labyrinthine",
+    "menu": false
+  },
+  {
+    "title": "Left to Bloom",
+    "event": "track.lefttobloom",
+    "original": "minecraft:music/game/left_to_bloom",
+    "menu": false
+  },
+  {
+    "title": "Lilypad",
+    "event": "track.lilypad",
+    "original": "minecraft:music/game/lilypad",
+    "menu": false
+  },
+  {
+    "title": "Living Mice",
+    "event": "track.livingmice",
+    "original": "minecraft:music/game/living_mice",
+    "menu": false
+  },
+  {
+    "title": "Memories",
+    "event": "track.memories",
+    "original": "minecraft:music/game/memories",
+    "menu": false
+  },
+  {
+    "title": "Mice on Venus",
+    "event": "track.miceonvenus",
+    "original": "minecraft:music/game/mice_on_venus",
+    "menu": false
+  },
+  {
+    "title": "Minecraft",
+    "event": "track.minecraft",
+    "original": "minecraft:music/game/minecraft",
+    "menu": false
+  },
+  {
+    "title": "Moog City 2",
+    "event": "track.moogcity2",
+    "original": "minecraft:music/menu/moog_city_2",
+    "menu": true
+  },
+  {
+    "title": "Mutation",
+    "event": "track.mutation",
+    "original": "minecraft:music/menu/mutation",
+    "menu": true
+  },
+  {
+    "title": "Nightly",
+    "event": "track.nightly",
+    "original": "minecraft:music/game/nightly",
+    "menu": false
+  },
+  {
+    "title": "O's Piano",
+    "event": "track.ospiano",
+    "original": "minecraft:music/game/os_piano",
+    "menu": false
+  },
+  {
+    "title": "One More Day",
+    "event": "track.onemoreday",
+    "original": "minecraft:music/game/one_more_day",
+    "menu": false
+  },
+  {
+    "title": "Oxygène",
+    "event": "track.oxygene",
+    "original": "minecraft:music/game/oxygene",
+    "menu": false
+  },
+  {
+    "title": "pokopoko",
+    "event": "track.pokopoko",
+    "original": "minecraft:music/game/pokopoko",
+    "menu": false
+  },
+  {
+    "title": "Puzzlebox",
+    "event": "track.puzzlebox",
+    "original": "minecraft:music/game/puzzlebox",
+    "menu": false
+  },
+  {
+    "title": "Rubedo",
+    "event": "track.rubedo",
+    "original": "minecraft:music/game/nether/nether_wastes/rubedo",
+    "menu": false
+  },
+  {
+    "title": "Shores",
+    "event": "track.shores",
+    "original": "minecraft:music/game/shores",
+    "menu": false
+  },
+  {
+    "title": "Shuniji",
+    "event": "track.shuniji",
+    "original": "minecraft:music/game/water/shuniji",
+    "menu": false
+  },
+  {
+    "title": "So Below",
+    "event": "track.sobelow",
+    "original": "minecraft:music/game/nether/soulsand_valley/so_below",
+    "menu": false
+  },
+  {
+    "title": "Stand Tall",
+    "event": "track.standtall",
+    "original": "minecraft:music/game/stand_tall",
+    "menu": false
+  },
+  {
+    "title": "Subwoofer Lullaby",
+    "event": "track.subwooferlullaby",
+    "original": "minecraft:music/game/subwoofer_lullaby",
+    "menu": false
+  },
+  {
+    "title": "Sweden",
+    "event": "track.sweden",
+    "original": "minecraft:music/game/sweden",
+    "menu": false
+  },
+  {
+    "title": "Taswell",
+    "event": "track.taswell",
+    "original": "minecraft:music/game/creative/taswell",
+    "menu": false
+  },
+  {
+    "title": "The End",
+    "event": "track.theend",
+    "original": "minecraft:music/game/end/the_end",
+    "menu": false
+  },
+  {
+    "title": "Warmth",
+    "event": "track.warmth",
+    "original": "minecraft:music/game/nether/warmth",
+    "menu": false
+  },
+  {
+    "title": "Watcher",
+    "event": "track.watcher",
+    "original": "minecraft:music/game/watcher",
+    "menu": false
+  },
+  {
+    "title": "Wending",
+    "event": "track.wending",
+    "original": "minecraft:music/game/wending",
+    "menu": false
+  },
+  {
+    "title": "Wet Hands",
+    "event": "track.wethands",
+    "original": "minecraft:music/game/wet_hands",
+    "menu": false
+  },
+  {
+    "title": "yakusoku",
+    "event": "track.yakusoku",
+    "original": "minecraft:music/game/yakusoku",
+    "menu": false
+  }
+]

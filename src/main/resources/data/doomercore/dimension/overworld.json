@@ -1,0 +1,13 @@
+{
+  "type": "doomercore:overworld",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "doomercore:frozen/plains",
+      "layers": [],
+      "features": false,
+      "lakes": false,
+      "structure_overrides": []
+    }
+  }
+}

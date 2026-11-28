@@ -1,0 +1,13 @@
+{
+  "type": "doomercore:end",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "doomercore:frozen/the_end",
+      "layers": [],
+      "features": false,
+      "lakes": false,
+      "structure_overrides": []
+    }
+  }
+}

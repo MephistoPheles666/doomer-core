@@ -1,0 +1,487 @@
+{
+  "textures": {
+    "bottle": "doomercore:item/beer_bottle",
+    "particle": "doomercore:item/beer_bottle"
+  },
+  "gui_light": "front",
+  "elements": [
+    {
+      "from": [
+        5.5,
+        1,
+        5.5
+      ],
+      "to": [
+        10.5,
+        1.8,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            7,
+            5,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            7,
+            5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            7,
+            5,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            7,
+            5,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            5,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#bottle",
+          "uv": [
+            3,
+            8,
+            8,
+            13
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        1.8,
+        5.5
+      ],
+      "to": [
+        10.5,
+        9,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            5,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            5,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            5,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#bottle",
+          "uv": [
+            3,
+            8,
+            8,
+            13
+          ]
+        },
+        "down": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            5,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        5.35,
+        3,
+        5.35
+      ],
+      "to": [
+        10.65,
+        7.2,
+        10.65
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bottle",
+          "uv": [
+            5,
+            0,
+            10,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#bottle",
+          "uv": [
+            5,
+            0,
+            10,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#bottle",
+          "uv": [
+            5,
+            0,
+            10,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#bottle",
+          "uv": [
+            5,
+            0,
+            10,
+            5
+          ]
+        },
+        "up": {
+          "texture": "#bottle",
+          "uv": [
+            5,
+            4,
+            10,
+            5
+          ]
+        },
+        "down": {
+          "texture": "#bottle",
+          "uv": [
+            5,
+            4,
+            10,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.1,
+        9,
+        6.1
+      ],
+      "to": [
+        9.9,
+        10.4,
+        9.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        "west": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            0,
+            4,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.9,
+        10.4,
+        6.9
+      ],
+      "to": [
+        9.1,
+        13.8,
+        9.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            8,
+            3,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            8,
+            3,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            8,
+            3,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            8,
+            3,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            8,
+            3,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#bottle",
+          "uv": [
+            0,
+            8,
+            3,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6.7,
+        13.8,
+        6.7
+      ],
+      "to": [
+        9.3,
+        14.6,
+        9.3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bottle",
+          "uv": [
+            8,
+            8,
+            11,
+            10
+          ]
+        },
+        "south": {
+          "texture": "#bottle",
+          "uv": [
+            8,
+            8,
+            11,
+            10
+          ]
+        },
+        "east": {
+          "texture": "#bottle",
+          "uv": [
+            8,
+            8,
+            11,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#bottle",
+          "uv": [
+            8,
+            8,
+            11,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#bottle",
+          "uv": [
+            8,
+            10,
+            11,
+            13
+          ]
+        },
+        "down": {
+          "texture": "#bottle",
+          "uv": [
+            8,
+            8,
+            11,
+            10
+          ]
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        1.5
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        1.5
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        -0.5,
+        5.6,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        -0.5,
+        5.6,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    }
+  }
+}

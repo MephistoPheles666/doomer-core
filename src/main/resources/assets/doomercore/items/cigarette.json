@@ -1,0 +1,231 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:damaged",
+    "on_true": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:damage",
+      "normalize": true,
+      "entries": [
+        {
+          "threshold": 0.03226,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_1"
+          }
+        },
+        {
+          "threshold": 0.06452,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_2"
+          }
+        },
+        {
+          "threshold": 0.09677,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_3"
+          }
+        },
+        {
+          "threshold": 0.12903,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_4"
+          }
+        },
+        {
+          "threshold": 0.16129,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_5"
+          }
+        },
+        {
+          "threshold": 0.19355,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_6"
+          }
+        },
+        {
+          "threshold": 0.22581,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_7"
+          }
+        },
+        {
+          "threshold": 0.25806,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_8"
+          }
+        },
+        {
+          "threshold": 0.29032,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_9"
+          }
+        },
+        {
+          "threshold": 0.32258,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_10"
+          }
+        },
+        {
+          "threshold": 0.35484,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_11"
+          }
+        },
+        {
+          "threshold": 0.3871,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_12"
+          }
+        },
+        {
+          "threshold": 0.41935,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_13"
+          }
+        },
+        {
+          "threshold": 0.45161,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_14"
+          }
+        },
+        {
+          "threshold": 0.48387,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_15"
+          }
+        },
+        {
+          "threshold": 0.51613,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_16"
+          }
+        },
+        {
+          "threshold": 0.54839,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_17"
+          }
+        },
+        {
+          "threshold": 0.58065,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_18"
+          }
+        },
+        {
+          "threshold": 0.6129,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_19"
+          }
+        },
+        {
+          "threshold": 0.64516,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_20"
+          }
+        },
+        {
+          "threshold": 0.67742,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_21"
+          }
+        },
+        {
+          "threshold": 0.70968,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_22"
+          }
+        },
+        {
+          "threshold": 0.74194,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_23"
+          }
+        },
+        {
+          "threshold": 0.77419,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_24"
+          }
+        },
+        {
+          "threshold": 0.80645,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_25"
+          }
+        },
+        {
+          "threshold": 0.83871,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_26"
+          }
+        },
+        {
+          "threshold": 0.87097,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_27"
+          }
+        },
+        {
+          "threshold": 0.90323,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_28"
+          }
+        },
+        {
+          "threshold": 0.93548,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_29"
+          }
+        },
+        {
+          "threshold": 0.96774,
+          "model": {
+            "type": "minecraft:model",
+            "model": "doomercore:item/cigarette_burn/stub_30"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "doomercore:item/cigarette_burn/stub_0"
+      }
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "doomercore:item/cigarette"
+    }
+  }
+}

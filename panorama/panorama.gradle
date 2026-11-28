@@ -1,0 +1,38 @@
+// ./gradlew -Ppanorama runPanorama [-PpanoramaScenes=1,5]   (developer tool, never shipped)
+sourceSets {
+    panorama {
+        java.srcDirs = ['panorama', 'verification/background']
+        resources.srcDirs = ['panorama/resources']
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+        runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+    }
+}
+loom {
+    mods {
+        doomercore { sourceSet sourceSets.main }
+        doomerpanorama { sourceSet sourceSets.panorama }
+    }
+    runs {
+        panorama {
+            client()
+            source sourceSets.panorama
+            runDir 'build/panorama'
+            if (project.hasProperty('panoramaScenes')) vmArg "-Dpanorama.scenes=${project.property('panoramaScenes')}"
+        }
+    }
+}
+
+def preparePanorama = tasks.register('preparePanorama') {
+    def options = file('build/panorama/options.txt')
+    doLast {
+        options.parentFile.mkdirs()
+        options.text = 'guiScale:2\nrenderDistance:12\nsimulationDistance:5\nfullscreen:false\nmaxFps:60\nenableVsync:false\ngamma:0.5\n' +
+                'onboardAccessibility:false\nshowSubtitles:false\ntutorialStep:none\npauseOnLostFocus:false\nskipMultiplayerWarning:true\n'
+    }
+}
+tasks.matching { it.name == 'runPanorama' }.configureEach {
+    dependsOn preparePanorama
+    environment 'ALSOFT_DRIVERS', 'null'
+    environment 'SDL_WINDOW_ACTIVATE_WHEN_SHOWN', '0'
+    environment 'SDL_WINDOW_ACTIVATE_WHEN_RAISED', '0'
+}

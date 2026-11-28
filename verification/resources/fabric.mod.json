@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "doomerchecks",
+  "version": "1.0.19",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["checks.ServerChecks"],
+    "client": ["checks.ClientChecks", "checks.VisualProbe"]
+  },
+  "mixins": ["doomerchecks.mixins.json"],
+  "depends": { "doomercore": "*" }
+}

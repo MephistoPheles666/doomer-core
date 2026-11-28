@@ -1,0 +1,34 @@
+{
+  "required": true,
+  "package": "hu.samuel.doomercore.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "HandsMixin",
+    "HumanoidMixin",
+    "PostEffectMixin",
+    "MusicAccessor",
+    "MusicTickMixin",
+    "MusicVolumeMixin",
+    "AvatarItemMixin",
+    "CigaretteLayerMixin",
+    "AvatarStateMixin",
+    "WinterWeatherMixin",
+    "TravelSoundMixin",
+    "LogoBrandingMixin",
+    "SplashBrandingMixin",
+    "PanoramaMixin",
+    "CubeMapMixin",
+    "CameraBoozeMixin",
+    "DarknessMixin",
+    "DrunkStepsMixin",
+    "DownedKeysMixin",
+    "DownedLookMixin",
+    "CollapseMixin",
+    "UnderSnowDigMixin",
+    "UnderSnowOutlineMixin",
+    "UnderSnowClickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

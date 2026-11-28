@@ -1,0 +1,13 @@
+{
+  "type": "doomercore:nether",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "doomercore:frozen/nether_wastes",
+      "layers": [],
+      "features": false,
+      "lakes": false,
+      "structure_overrides": []
+    }
+  }
+}

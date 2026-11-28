@@ -1,0 +1,32 @@
+{
+  "variants": {
+    "age=0,axis=x": {
+      "model": "doomercore:block/drying_tobacco_0"
+    },
+    "age=0,axis=z": {
+      "model": "doomercore:block/drying_tobacco_0",
+      "y": 90
+    },
+    "age=1,axis=x": {
+      "model": "doomercore:block/drying_tobacco_1"
+    },
+    "age=1,axis=z": {
+      "model": "doomercore:block/drying_tobacco_1",
+      "y": 90
+    },
+    "age=2,axis=x": {
+      "model": "doomercore:block/drying_tobacco_2"
+    },
+    "age=2,axis=z": {
+      "model": "doomercore:block/drying_tobacco_2",
+      "y": 90
+    },
+    "age=3,axis=x": {
+      "model": "doomercore:block/drying_tobacco_3"
+    },
+    "age=3,axis=z": {
+      "model": "doomercore:block/drying_tobacco_3",
+      "y": 90
+    }
+  }
+}

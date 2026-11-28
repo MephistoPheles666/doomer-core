@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "doomercore:tobacco",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "doomercore:drying_tobacco",
+                "state": {
+                  "age": "3"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "doomercore:green_tobacco_leaf"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

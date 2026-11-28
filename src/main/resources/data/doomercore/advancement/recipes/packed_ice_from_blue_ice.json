@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "doomercore:packed_ice_from_blue_ice"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_blue_ice": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:blue_ice"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_blue_ice"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "doomercore:packed_ice_from_blue_ice"
+    ]
+  }
+}

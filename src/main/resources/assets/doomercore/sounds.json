@@ -1,0 +1,562 @@
+{
+  "track.afamiliarroom": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/a_familiar_room",
+        "stream": true
+      }
+    ]
+  },
+  "track.aerie": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/swamp/aerie",
+        "stream": true
+      }
+    ]
+  },
+  "track.alpha": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/end/alpha",
+        "stream": true
+      }
+    ]
+  },
+  "track.anordinaryday": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/an_ordinary_day",
+        "stream": true
+      }
+    ]
+  },
+  "track.ancestry": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/ancestry",
+        "stream": true
+      }
+    ]
+  },
+  "track.ariamath": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/creative/aria_math",
+        "stream": true
+      }
+    ]
+  },
+  "track.axolotl": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/water/axolotl",
+        "stream": true
+      }
+    ]
+  },
+  "track.balladofthecats": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/nether/ballad_of_the_cats",
+        "stream": true
+      }
+    ]
+  },
+  "track.beginning2": {
+    "sounds": [
+      {
+        "name": "doomercore:music/menu/beginning_2",
+        "stream": true
+      }
+    ]
+  },
+  "track.belowandabove": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/below_and_above",
+        "stream": true
+      }
+    ]
+  },
+  "track.biomefest": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/creative/biome_fest",
+        "stream": true
+      }
+    ]
+  },
+  "track.blindspots": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/creative/blind_spots",
+        "stream": true
+      }
+    ]
+  },
+  "track.boss": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/end/boss",
+        "stream": true
+      }
+    ]
+  },
+  "track.brokenclocks": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/broken_clocks",
+        "stream": true
+      }
+    ]
+  },
+  "track.bromeliad": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/bromeliad",
+        "stream": true
+      }
+    ]
+  },
+  "track.chrysopoeia": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/nether/crimson_forest/chrysopoeia",
+        "stream": true
+      }
+    ]
+  },
+  "track.clark": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/clark",
+        "stream": true
+      }
+    ]
+  },
+  "track.comfortingmemories": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/comforting_memories",
+        "stream": true
+      }
+    ]
+  },
+  "track.concretehalls": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/nether/concrete_halls",
+        "stream": true
+      }
+    ]
+  },
+  "track.crescentdunes": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/crescent_dunes",
+        "stream": true
+      }
+    ]
+  },
+  "track.danny": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/danny",
+        "stream": true
+      }
+    ]
+  },
+  "track.deadvoxel": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/nether/dead_voxel",
+        "stream": true
+      }
+    ]
+  },
+  "track.deeper": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/deeper",
+        "stream": true
+      }
+    ]
+  },
+  "track.dragonfish": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/water/dragon_fish",
+        "stream": true
+      }
+    ]
+  },
+  "track.dreiton": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/creative/dreiton",
+        "stream": true
+      }
+    ]
+  },
+  "track.dryhands": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/dry_hands",
+        "stream": true
+      }
+    ]
+  },
+  "track.ebb": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/ebb",
+        "stream": true
+      }
+    ]
+  },
+  "track.echointhewind": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/echo_in_the_wind",
+        "stream": true
+      }
+    ]
+  },
+  "track.eldunknown": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/eld_unknown",
+        "stream": true
+      }
+    ]
+  },
+  "track.endless": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/endless",
+        "stream": true
+      }
+    ]
+  },
+  "track.featherfall": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/featherfall",
+        "stream": true
+      }
+    ]
+  },
+  "track.firebugs": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/swamp/firebugs",
+        "stream": true
+      }
+    ]
+  },
+  "track.fireflies": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/fireflies",
+        "stream": true
+      }
+    ]
+  },
+  "track.floatingdream": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/floating_dream",
+        "stream": true
+      }
+    ]
+  },
+  "track.floatingtrees": {
+    "sounds": [
+      {
+        "name": "doomercore:music/menu/floating_trees",
+        "stream": true
+      }
+    ]
+  },
+  "track.haggstrom": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/haggstrom",
+        "stream": true
+      }
+    ]
+  },
+  "track.hauntmuskie": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/creative/haunt_muskie",
+        "stream": true
+      }
+    ]
+  },
+  "track.home": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/home",
+        "stream": true
+      }
+    ]
+  },
+  "track.infiniteamethyst": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/infinite_amethyst",
+        "stream": true
+      }
+    ]
+  },
+  "track.key": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/key",
+        "stream": true
+      }
+    ]
+  },
+  "track.komorebi": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/komorebi",
+        "stream": true
+      }
+    ]
+  },
+  "track.labyrinthine": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/swamp/labyrinthine",
+        "stream": true
+      }
+    ]
+  },
+  "track.lefttobloom": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/left_to_bloom",
+        "stream": true
+      }
+    ]
+  },
+  "track.lilypad": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/lilypad",
+        "stream": true
+      }
+    ]
+  },
+  "track.livingmice": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/living_mice",
+        "stream": true
+      }
+    ]
+  },
+  "track.memories": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/memories",
+        "stream": true
+      }
+    ]
+  },
+  "track.miceonvenus": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/mice_on_venus",
+        "stream": true
+      }
+    ]
+  },
+  "track.minecraft": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/minecraft",
+        "stream": true
+      }
+    ]
+  },
+  "track.moogcity2": {
+    "sounds": [
+      {
+        "name": "doomercore:music/menu/moog_city_2",
+        "stream": true
+      }
+    ]
+  },
+  "track.mutation": {
+    "sounds": [
+      {
+        "name": "doomercore:music/menu/mutation",
+        "stream": true
+      }
+    ]
+  },
+  "track.nightly": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/nightly",
+        "stream": true
+      }
+    ]
+  },
+  "track.ospiano": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/os_piano",
+        "stream": true
+      }
+    ]
+  },
+  "track.onemoreday": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/one_more_day",
+        "stream": true
+      }
+    ]
+  },
+  "track.oxygene": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/oxygene",
+        "stream": true
+      }
+    ]
+  },
+  "track.pokopoko": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/pokopoko",
+        "stream": true
+      }
+    ]
+  },
+  "track.puzzlebox": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/puzzlebox",
+        "stream": true
+      }
+    ]
+  },
+  "track.rubedo": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/nether/nether_wastes/rubedo",
+        "stream": true
+      }
+    ]
+  },
+  "track.shores": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/shores",
+        "stream": true
+      }
+    ]
+  },
+  "track.shuniji": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/water/shuniji",
+        "stream": true
+      }
+    ]
+  },
+  "track.sobelow": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/nether/soulsand_valley/so_below",
+        "stream": true
+      }
+    ]
+  },
+  "track.standtall": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/stand_tall",
+        "stream": true
+      }
+    ]
+  },
+  "track.subwooferlullaby": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/subwoofer_lullaby",
+        "stream": true
+      }
+    ]
+  },
+  "track.sweden": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/sweden",
+        "stream": true
+      }
+    ]
+  },
+  "track.taswell": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/creative/taswell",
+        "stream": true
+      }
+    ]
+  },
+  "track.theend": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/end/the_end",
+        "stream": true
+      }
+    ]
+  },
+  "track.warmth": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/nether/warmth",
+        "stream": true
+      }
+    ]
+  },
+  "track.watcher": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/watcher",
+        "stream": true
+      }
+    ]
+  },
+  "track.wending": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/wending",
+        "stream": true
+      }
+    ]
+  },
+  "track.wethands": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/wet_hands",
+        "stream": true
+      }
+    ]
+  },
+  "track.yakusoku": {
+    "sounds": [
+      {
+        "name": "doomercore:music/game/yakusoku",
+        "stream": true
+      }
+    ]
+  }
+}

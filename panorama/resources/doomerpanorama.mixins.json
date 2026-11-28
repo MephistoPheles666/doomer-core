@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "checks.background",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["BackgroundWindowMixin", "BackgroundMouseMixin", "BackgroundGrabMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

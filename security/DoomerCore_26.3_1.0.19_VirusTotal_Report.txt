@@ -1,0 +1,115 @@
+﻿VIRUSTOTAL SECURITY SCAN REPORT
+========================================
+File: DoomerCore_26.3_1.0.19.jar
+Size: 322132034 bytes
+Size: 307.21 MiB
+SHA256: a28d61c4452d2c2e9a3e9b26eaf985c6dc57db4f019b2fecc48f6685ea8bb9ae
+SHA512: 6C7AFE31F2E8B661368367FE2D4EBA50E05A070BCACDE210A0B87C1365A27395ED0080D441BE7B8CBDD4BE6ADC5448202385D6A05B405CCCCAA09562CD949B69
+Submitted UTC: 2026-11-28T22:39:16.6203630Z
+Analysis ID: MWM5YjBmNzE1MzMyZDQ4ZTU4NWEwZmRhZWM1YTJkNmQ6MTc5NTkwNTU1NQ==
+Public report: https://www.virustotal.com/gui/file/a28d61c4452d2c2e9a3e9b26eaf985c6dc57db4f019b2fecc48f6685ea8bb9ae
+
+ANALYSIS SUMMARY
+========================================
+Status: completed
+Retrieved UTC: 2026-11-28T22:41:48.4029882Z
+Total engine results: 72
+Malicious: 0
+Suspicious: 0
+Undetected: 63
+Harmless: 0
+Timeout: 1
+Confirmed timeout: 0
+Failure: 1
+Unsupported file type: 7
+
+INDIVIDUAL ANTIVIRUS ENGINE RESULTS
+========================================
+
+Engine                Category         Detection Version                         Updated  Method   
+------                --------         --------- -------                         -------  ------   
+Acronis               undetected                 1.2.0.121                       20240328 blacklist
+AhnLab-V3             undetected                 3.30.3.10716                    20261128 blacklist
+alibabacloud          undetected                 2.2.0                           20250321 blacklist
+ALYac                 undetected                 2.0.0.10                        20261128 blacklist
+Antiy-AVL             undetected                 3.0                             20261128 blacklist
+APEX                  type-unsupported           6.847                           20261128 blacklist
+Arcabit               undetected                 2025.0.0.23                     20261128 blacklist
+Avast                 undetected                 23.9.8494.0                     20261128 blacklist
+Avast-Mobile          undetected                 261128-00                       20261128 blacklist
+AVG                   undetected                 23.9.8494.0                     20261128 blacklist
+Avira                 undetected                 8.3.3.24                        20261128 blacklist
+BitDefender           undetected                 7.2                             20261128 blacklist
+BitDefenderFalx       type-unsupported           2.0.936                         20261022 blacklist
+Bkav                  undetected                 8.2.40(8338)                    20261128 blacklist
+CAT-QuickHeal         undetected                 22.00                           20261127 blacklist
+ClamAV                undetected                 1.5.5.0                         20261128 blacklist
+CMC                   undetected                 2.4.2022.1                      20261128 blacklist
+CrowdStrike           undetected                 1.0                             20230417 blacklist
+CTX                   undetected                 2026.10.27.1                    20261128 blacklist
+Cylance               type-unsupported           3.0.0.0                         20261126 blacklist
+Cynet                 type-unsupported           4.0.3.4                         20261128 blacklist
+DeepInstinct          failure                    5.0.0.8                         20260614 blacklist
+DrWeb                 undetected                 7.0.76.8280                     20261128 blacklist
+Elastic               type-unsupported           4.0.303                         20261127 blacklist
+Emsisoft              undetected                 2024.8.0.61147                  20261128 blacklist
+ESET-NOD32            undetected                 18.2.18.0                       20261128 blacklist
+Fortinet              undetected                 7.0.48.0                        20261128 blacklist
+F-Secure              undetected                 18.10.1547.307                  20261128 blacklist
+GData                 undetected                 GD:27.46882AVA:64.32275         20261128 blacklist
+Google                undetected                 1795897860                      20261128 blacklist
+Gridinsoft            undetected                 1.0.262.174                     20261128 blacklist
+huorong               undetected                 879d192:879d192:b8b50e3:b8b50e3 20261128 blacklist
+Ikarus                undetected                 6.5.4.0                         20261128 blacklist
+Jiangmin              undetected                 16.0.100                        20261127 blacklist
+K7AntiVirus           undetected                 14.97.61633                     20261128 blacklist
+K7GW                  undetected                 14.97.61634                     20261128 blacklist
+Kaspersky             undetected                 22.0.1.28                       20261128 blacklist
+Kingsoft              undetected                 None                            20261128 blacklist
+Lionic                undetected                 8.16                            20261128 blacklist
+Malwarebytes          undetected                 3.1.0.301                       20261128 blacklist
+MaxSecure             undetected                 4.0.3.0                         20261127 blacklist
+McAfeeD               undetected                 1.2.0.17082                     20261128 blacklist
+Microsoft             undetected                 1.26100                         20261128 blacklist
+MicroWorld-eScan      undetected                 14.0.409.0                      20261128 blacklist
+NANO-Antivirus        undetected                 1.0.170.26895                   20261128 blacklist
+Paloalto              type-unsupported           0.9.0.1003                      20261128 blacklist
+Panda                 undetected                 4.6.4.2                         20261128 blacklist
+Rising                undetected                 25.0.0.28                       20261128 blacklist
+Sangfor               undetected                 2.22.3.0                        20261127 blacklist
+SentinelOne           undetected                 7.8.0.2                         20260924 blacklist
+Skyhigh               timeout                                                    20261128 blacklist
+Sophos                undetected                 3.7.2.1                         20261128 blacklist
+SUPERAntiSpyware      undetected                 5.6.0.1032                      20261126 blacklist
+Symantec              undetected                 1.22.0.0                        20261128 blacklist
+SymantecMobileInsight type-unsupported           2.0                             20260123 blacklist
+TACHYON               undetected                 2026-11-28.02                   20261128 blacklist
+Tencent               undetected                 1.0.0.1                         20261128 blacklist
+TrellixENS            undetected                 6.0.6.653                       20261128 blacklist
+TrendMicro            undetected                 24.550.0.1002                   20261128 blacklist
+TrendMicro-HouseCall  undetected                 24.550.0.1002                   20261128 blacklist
+Trustlook             undetected                 1.0                             20261128 blacklist
+Varist                undetected                 6.6.1.3                         20261128 blacklist
+VBA32                 undetected                 5.7.1                           20261128 blacklist
+VIPRE                 undetected                 6.0.0.35                        20261128 blacklist
+VirIT                 undetected                 9.5.1349                        20261127 blacklist
+ViRobot               undetected                 2026-11-29.00                   20261128 blacklist
+Webroot               undetected                 1.9.0.8                         20250227 blacklist
+Xcitium               undetected                 39146                           20261128 blacklist
+Yandex                undetected                 5.5.2.24                        20261127 blacklist
+Zillya                undetected                 2.0.0.5739                      20261127 blacklist
+ZoneAlarm             undetected                 6.29-121127245                  20261128 blacklist
+Zoner                 undetected                 2.2.2.0                         20261128 blacklist
+
+
+
+
+FILE INTEGRITY VERIFICATION
+========================================
+Original SHA256: a28d61c4452d2c2e9a3e9b26eaf985c6dc57db4f019b2fecc48f6685ea8bb9ae
+Final SHA256: a28d61c4452d2c2e9a3e9b26eaf985c6dc57db4f019b2fecc48f6685ea8bb9ae
+File unchanged: True
+
+FINAL RESULT
+========================================
+No threats detected by the reporting antivirus engines.

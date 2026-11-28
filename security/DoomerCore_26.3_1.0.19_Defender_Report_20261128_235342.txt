@@ -1,0 +1,185 @@
+
+========================================================================
+MICROSOFT DEFENDER SECURITY SCAN REPORT
+========================================================================
+File: DoomerCore_26.3_1.0.19.jar
+File size: 322132034 bytes
+File size: 307.21 MiB
+SHA256: A28D61C4452D2C2E9A3E9B26EAF985C6DC57DB4F019B2FECC48F6685EA8BB9AE
+SHA512: 6C7AFE31F2E8B661368367FE2D4EBA50E05A070BCACDE210A0B87C1365A27395ED0080D441BE7B8CBDD4BE6ADC5448202385D6A05B405CCCCAA09562CD949B69
+Started UTC: 2026-11-28T22:53:42.7776155Z
+Report type: Anonymized public security report
+Computer name: REDACTED
+Windows username: REDACTED
+Local filesystem paths: REDACTED
+
+========================================================================
+SECURITY INTELLIGENCE
+========================================================================
+Using currently installed security intelligence.
+
+========================================================================
+MICROSOFT DEFENDER CONFIGURATION
+========================================================================
+Product version: 4.18.26100.4
+Engine version: 1.1.26100.4
+Service version: 4.18.26100.4
+Running mode: Normal
+Antivirus enabled: True
+Antivirus service enabled: True
+Signature version: 1.463.514.0
+Signature age: 0 days
+Signature updated UTC: 2026-11-28T13:43:27.0000000Z
+Signatures outdated: False
+Real-time protection: True
+Behavior monitoring: True
+Tamper protection: True
+Antispyware enabled: True
+Network inspection enabled: True
+IOAV protection enabled: True
+Archive scanning preference: True
+Script scanning preference: True
+PUA protection: 1
+Cloud protection setting: 2
+Cloud block level: 0
+
+========================================================================
+SCAN 1: ORIGINAL JAR ARCHIVE
+========================================================================
+Started UTC: 2026-11-28T22:53:44.8134577Z
+Scan type: Custom
+Archive scanning: Enabled for this custom scan
+File exclusions: Ignored for this custom scan
+Automatic remediation: Disabled for this custom scan
+
+Scan starting...
+Scan finished.
+Scanning [REDACTED TARGET] found no threats.
+
+Exit code: 0
+Scanner execution error: False
+Diagnostic lines omitted for privacy: 0
+Finished UTC: 2026-11-28T22:53:44.8528422Z
+Duration: 00:00:00.0400622
+Result: NO THREATS DETECTED
+
+========================================================================
+ARCHIVE EXTRACTION
+========================================================================
+Original archive extraction: Successful
+
+========================================================================
+NESTED ARCHIVE ANALYSIS
+========================================================================
+Nested archives processed: 0
+Nested extraction errors: 0
+Unprocessed nested archives: 0
+
+========================================================================
+ARCHIVE CONTENT INVENTORY
+========================================================================
+Total extracted files: 650
+Total extracted bytes: 323364349
+Java CLASS files: 133
+Embedded JAR files: 0
+Embedded ZIP files: 0
+DLL libraries: 0
+EXE executables: 0
+Native libraries: 0
+PowerShell scripts: 0
+Batch scripts: 0
+JavaScript files: 0
+JSON files: 274
+PNG files: 168
+OGG files: 70
+
+========================================================================
+FILE EXTENSION STATISTICS
+========================================================================
+
+Name    Count
+----    -----
+.json     274
+.png      168
+.class    133
+.ogg       70
+.fsh        2
+.mcmeta     1
+.MF         1
+.txt        1
+
+
+
+========================================================================
+SCAN 2: ALL EXTRACTED CONTENT
+========================================================================
+Started UTC: 2026-11-28T22:53:45.7347125Z
+Scan type: Custom
+Archive scanning: Enabled for this custom scan
+File exclusions: Ignored for this custom scan
+Automatic remediation: Disabled for this custom scan
+
+Scan starting...
+Scan finished.
+Scanning [REDACTED TARGET] found no threats.
+
+Exit code: 0
+Scanner execution error: False
+Diagnostic lines omitted for privacy: 0
+Finished UTC: 2026-11-28T22:53:45.9624040Z
+Duration: 00:00:00.2282153
+Result: NO THREATS DETECTED
+
+========================================================================
+EXTRACTED CONTENT VERIFICATION
+========================================================================
+Files before scanning: 650
+Files after scanning: 650
+Extracted inventory unchanged: True
+
+========================================================================
+TEMPORARY FILE CLEANUP
+========================================================================
+Temporary files removed successfully.
+
+========================================================================
+FILE INTEGRITY VERIFICATION
+========================================================================
+Original SHA256: A28D61C4452D2C2E9A3E9B26EAF985C6DC57DB4F019B2FECC48F6685EA8BB9AE
+Final SHA256: A28D61C4452D2C2E9A3E9B26EAF985C6DC57DB4F019B2FECC48F6685EA8BB9AE
+Original file unchanged: True
+
+========================================================================
+FINAL SECURITY SUMMARY
+========================================================================
+Original archive scan exit code: 0
+Extracted content scan exit code: 0
+Original archive scan passed: True
+Extracted content scan passed: True
+Archive extraction successful: True
+Nested archives processed: 0
+Nested extraction errors or limits: 0
+Extracted files: 650
+Extracted inventory unchanged: True
+Original file unchanged: True
+
+FINAL RESULT: NO THREATS DETECTED
+
+Both the original JAR archive and its extracted
+contents were successfully scanned.
+Microsoft Defender Antivirus reported no threats
+using the security intelligence available at
+the time of analysis.
+
+========================================================================
+REPORT INFORMATION
+========================================================================
+Finished UTC: 2026-11-28T22:53:46.4878013Z
+Total duration: 00:00:03.7107478
+Scanner: Microsoft Defender Antivirus
+Report format: Plain text UTF-8
+Computer name: REDACTED
+Windows username: REDACTED
+Local filesystem paths: REDACTED
+Native diagnostic output: Privacy-filtered
+Report authentication: Self-generated, not digitally signed
